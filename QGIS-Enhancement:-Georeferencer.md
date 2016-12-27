@@ -83,6 +83,12 @@ Another project used during the development contains
    * an closer view of the intersection area
       * ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.project_folds_closeup.png)
 
+These 'cutlines' have been added to the Georeferencer
+* the goal is, with the help of gdal, to extract the portion(s) of the raster without the folds
+
+ ![Project Overview Folds-Map with Cutline](images/1811.Stadtbezirke_von_Berlin.5800.B2.area.png)  ![Project Overview Folds-Map with Cutline](images/1811.Stadtbezirke_von_Berlin.5800.B2.png)
+
+***
 
 ### Affected Files
 
