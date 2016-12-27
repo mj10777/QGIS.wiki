@@ -18,9 +18,23 @@ Update of present georeferencer
    * replacing exiting '.points' file
 * use of existing **QgsVectorLayer** logic for the placment of Gcp-Points 
 
+## Known Issues
+
+Loading, Adding and Deleting of Gcp-Points becomes very slow
+* after 200-300 Gcp-Points
+
+Interface for the creation, moving and deleting of Gcp-Points is different than the standard solution
+* the same 'Look and Feel' should be used
+
+Lack of default settings based on initial input
+* Srid taken from present QGIS settings as default
+* Output file names
+
 ## Spatialite Gcp-Logic
 
-TODO:
+The Spatialite Sql-Api offers possibilities to simplify the process of creating new Gcp-Points
+* when compiled with './configure --enable-gcp=yes'
+   * and is based on  'GrassGis code GPLv2+'
 
 ## Proposed Solution
 
