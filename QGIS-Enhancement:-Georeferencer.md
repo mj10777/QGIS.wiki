@@ -93,10 +93,10 @@ QGIS 2.*
 ## Issue Tracking ID(s)
 
 TABLEs with more than 1 Geometry
-[Gdal 2.*](https://hub.qgis.org/issues/12479)
+* [Gdal 2.*](https://hub.qgis.org/issues/12479)
 
 Metadata being improperly read that contains UTF-8
-[QgsRasterDataProvider::cStringList2Q_ without UTF8 support](https://hub.qgis.org/issues/15978)
+* [QgsRasterDataProvider::cStringList2Q_ without UTF8 support](https://hub.qgis.org/issues/15978)
 
 ## Votes
 
