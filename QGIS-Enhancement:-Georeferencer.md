@@ -38,7 +38,7 @@ The Spatialite Sql-Api offers possibilities to simplify the process of creating 
 * [Spatialite - Ground Control Points](https://www.gaia-gis.it/fossil/libspatialite/wiki?name=Ground+Control+Points)
 
 The Spatialite Sql-command **HasGCP()** is called to determine this
-* the Spatialite Gcp-Logic will only be used when this returns true durring runtime
+* the Spatialite Gcp-Logic will only be used when this returns true during runtime
 
 
 ## Proposed Solution
