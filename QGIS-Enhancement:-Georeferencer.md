@@ -15,8 +15,8 @@
 Update of present georeferencer
 * to resolve known problems
 * incorporate a Spatialite based support
-   * replacing exiting '.points' file
-* use of existing **QgsVectorLayer** logic for the placment of Gcp-Points 
+   * replacing existing '.points' file
+* use of existing **QgsVectorLayer** logic for the placement of Gcp-Points 
 
 ## Known Issues
 
@@ -45,7 +45,9 @@ Adapt present '.points' to a Spatialite version
 
 ### Example(s)
 
-TODO
+#### Project with Folds 
+
+#### Project many different Maps of a Series
 
 ### Affected Files
 
