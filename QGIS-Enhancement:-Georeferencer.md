@@ -12,7 +12,7 @@
 
 # Summary
 
-Update of present georeferencer
+Update of present Georeferencer
 * to resolve known problems
 * incorporate a Spatialite based support
    * replacing existing '.points' file
@@ -59,7 +59,14 @@ Project with cutlines:
 * 49 single maps that belong to a series
   * ![Project Single Map](images/qgis.georeferencer.map_gcp_without_cutline.png)
 
-  * ![Project Single Map with Cutline](images/qgis.georeferencer.project_straube_cutlines.png)
+Map with cutlines:
+  * ![Project Single Map with Cutline](images/qgis.georeferencer.map_gcp_with_cutline.png)
+
+Overview of Cutline geometries in QGIS
+* which can be turned on and off as needed
+* will be automatically loaded and removed with the start or end of the Georeferencer 
+  * ![Project Single Map with Cutline](images/qgis.georeferencer.project_QgsLayerTreeGroup.png)
+
 
 ### Affected Files
 
