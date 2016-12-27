@@ -93,11 +93,15 @@ These 'cutlines' ares stored in a TABLE called **create_mercator_polygons**
 
 `SRID=-1;POLYGON((1344.22709605395 -2210.74733930059,2681.815063826046 -2207.956858671117,2679.44121427365 -3115.595535630189,2682.384324842295 -4419.312057717847,1331.534463339523 -4415.706742714637,1340.016895216611 -2469.142965716317,1344.22709605395 -2210.74733930059))`
 
-`-I-> creating [1811.Stadtbezirke_von_Berlin.Parts/1811.Stadtbezirke_von_Berlin.5800.B2.tif]`
+Creating a csv file that looks like this:
+`id;WKT'
+'6;"POLYGON((1344.22709605395 -2210.74733930059,2681.815063826046 -2207.956858671117,2679.44121427365 -3115.595535630189,2682.384324842295 -4419.312057717847,1331.534463339523 -4415.706742714637,1340.016895216611 -2469.142965716317,1344.22709605395 -2210.74733930059))"`
+
+A gdalwarp command can be run, pretending that it is srid=3395 (WGS 84 / World Mercator)
 `gdalwarp -s_srs epsg:3395 -t_srs epsg:3395 -overwrite -crop_to_cutline -cutline 1811.Stadtbezirke_von_Berlin.Parts/csv/1811.Stadtbezirke_von_Berlin.5800.B2.csv 1811.Stadtbezirke_von_Berlin.5800.tif 1811.Stadtbezirke_von_Berlin.Parts/1811.Stadtbezirke_von_Berlin.5800.B2.tif`
 
-`-- remove the georeferencing information
-gdal_edit.py -unsetgt 1811.Stadtbezirke_von_Berlin.Parts/1811.Stadtbezirke_von_Berlin.5800.B2.tif
+Afterwhich the georeference information is removed:
+`gdal_edit.py -unsetgt 1811.Stadtbezirke_von_Berlin.Parts/1811.Stadtbezirke_von_Berlin.5800.B2.tif
 `
 
 The resulting image looks like this:
