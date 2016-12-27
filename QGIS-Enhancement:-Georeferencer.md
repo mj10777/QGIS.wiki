@@ -109,6 +109,12 @@ Afterwhich the georeference information is removed:
 The resulting image looks like this:
  ![Project Overview Folds-Map with Cutline](images/1811.Stadtbezirke_von_Berlin.5800.B2.png)
 
+The geoferencer can therefore create a gdal script (as it does now) to automate this process
+* one difference being that instead of creating a csv file as shown above
+   * it could query the geometry in **create_mercator_polygons** directly
+
+The Database, in this case, could contain all needed information for the 36 files.
+
 ***
 
 ### Affected Files
