@@ -47,9 +47,6 @@ Adapt present '.points' to a Spatialite version
 * that can be read by OGR  and used by **QgsVectorLayer**
 
 ### Example(s)
-
-#### Project with Folds 
-
 #### Project many different Maps of a Series
 
 One project used during the development contains
@@ -69,6 +66,11 @@ Overview of Cutline geometries in QGIS
 * which can be turned on and off as needed
 * will be automatically loaded and removed with the start or end of the Georeferencer 
   * ![Project Single Map with Cutline](images/qgis.georeferencer.project_QgsLayerTreeGroup.png)
+
+
+***
+
+#### Project with Folds 
 
 
 ### Affected Files
