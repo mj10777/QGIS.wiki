@@ -49,6 +49,14 @@ Adapt present '.points' to a Spatialite version
 
 #### Project many different Maps of a Series
 
+One project used during the development contains
+* 1 Overview Map
+* 49 single maps that belong to a series
+  * ![Project Overview Map](images/qgis.georeferencer.raster_straube_gcp.png)
+
+Project with cutlines:
+  * ![Project Overview Map with Cutline](images/qgis.georeferencer.project_straube_cutlines.png)
+
 ### Affected Files
 
 many of the present georeferencer files
