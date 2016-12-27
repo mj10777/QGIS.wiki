@@ -103,10 +103,13 @@ A gdalwarp command can be run, pretending that it is srid=3395 (WGS 84 / World M
 `gdalwarp -s_srs epsg:3395 -t_srs epsg:3395 -overwrite -crop_to_cutline -cutline 1811.Stadtbezirke_von_Berlin.Parts/csv/1811.Stadtbezirke_von_Berlin.5800.B2.csv 1811.Stadtbezirke_von_Berlin.5800.tif 1811.Stadtbezirke_von_Berlin.Parts/1811.Stadtbezirke_von_Berlin.5800.B2.tif`
 
 Afterwhich the georeference information is removed:
+
 `gdal_edit.py -unsetgt 1811.Stadtbezirke_von_Berlin.Parts/1811.Stadtbezirke_von_Berlin.5800.B2.tif
 `
 
 The resulting image looks like this:
+* since these folds are rarely straight, portions of the folds are containted in the cutlout image
+   * but are transparent (--> upper left corner)
  ![Project Overview Folds-Map with Cutline](images/1811.Stadtbezirke_von_Berlin.5800.B2.png)
 
 The geoferencer can therefore create a gdal script (as it does now) to automate this process
