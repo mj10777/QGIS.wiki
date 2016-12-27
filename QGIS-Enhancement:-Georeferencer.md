@@ -35,6 +35,8 @@ Lack of default settings based on initial input
 The Spatialite Sql-Api offers possibilities to simplify the process of creating new Gcp-Points
 * when compiled with './configure --enable-gcp=yes'
    * and is based on  'GrassGis code GPLv2+'
+* [Spatialite - Ground Control Points](https://www.gaia-gis.it/fossil/libspatialite/wiki?name=Ground+Control+Points)
+
 
 ## Proposed Solution
 
@@ -58,6 +60,9 @@ should speed up the usages
 
 Preparation for a QGIS 3.0
 * without direct '.points' support
+
+Gdal 2.* support must be properly handled
+* the the designed Database TABLE contains 2 geometry fields
 
 
 ## Backwards Compatibility
