@@ -108,7 +108,7 @@ Afterwhich the georeference information is removed:
 `
 
 The resulting image looks like this:
-* since these folds are rarely straight, portions of the folds are containted in the cutlout image
+* since these folds are rarely straight, portions of the folds are contained in the cutout image
    * but are transparent (--> upper left corner)
  ![Project Overview Folds-Map with Cutline](images/1811.Stadtbezirke_von_Berlin.5800.B2.png)
 
