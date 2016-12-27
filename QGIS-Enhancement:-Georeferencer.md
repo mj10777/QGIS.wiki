@@ -48,6 +48,7 @@ Adapt present '.points' to a Spatialite version
 
 ### Example(s)
 #### Project many different Maps of a Series
+* all images as seen in QGIS
 
 One project used during the development contains
 * 1 Overview Map
@@ -71,6 +72,16 @@ Overview of Cutline geometries in QGIS
 ***
 
 #### Project with Folds 
+* all images as seen in Georeferencer
+
+Another project used during the development contains
+* 1 Raster with Folds
+   * contains 36 areas between the folds that needed to be extracted
+      * ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.project_folds_overview.png)
+   * an intersection area
+      * ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.project_folds_area.png)
+   * an closer view of the intersection area
+      * ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.project_folds_closeup.png)
 
 
 ### Affected Files
