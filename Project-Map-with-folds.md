@@ -9,7 +9,7 @@ Loading a RasterLite2 Image from a Geo-Referenced File
 
 ```sql
 UPDATE 'create_mercator_polygons' SET cutline_polygon=
-( -- Update all of the Pixel-based Polygons to Polygongs of the Srid using the Polynomial Coefficients of the Gcp-Points
+( -- Update all of the Pixel-based Polygons to Polygons of the Srid using the Polynomial Coefficients of the Gcp-Points
  SELECT
   GCP_Transform
   (
