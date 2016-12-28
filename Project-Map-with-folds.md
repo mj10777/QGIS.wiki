@@ -2,7 +2,8 @@ Loading a RasterLite2 Image from a Geo-Referenced File
 
 [--> 'List of Sql-Commands'] (Home#commands) 
 
-[<-- 'QGIS-Enhancement:-Georeferencer'] (QGIS-Enhancement:-Georeferencer)
+[<-- 'QGIS-Enhancement:-Georeferencer'] (https://github.com/mj10777/QGIS/wiki/QGIS-Enhancement:-Georeferencer)
+
 
 ---
 
