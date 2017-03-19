@@ -120,6 +120,19 @@ The Database, in this case, could contain all needed information for the 36 file
 
 ***
 
+#### Project with using helper LINESTRINGs 
+* all images as seen in Georeferencer
+
+ ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.04.png)
+
+ ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
+
+
+
+   * [[`Pdf showing usage for a Folds project|https://raw.github.com/mj10777/QGIS/wiki/QGIS-Enhancement%3A-Georeferencer/pdf/qgis.1750.Berlin_Plan_de_la_ville_Schmettau.pdf ]]
+
+***
+
 ### Affected Files
 
 many of the present georeferencer files
