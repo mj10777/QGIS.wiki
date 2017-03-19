@@ -125,6 +125,9 @@ The geoferencer can therefore create a gdal script (as it does now) to automate 
 
 The Database, in this case, could contain all needed information for the 36 files.
 
+The created script would extract the 36 images
+* each of which would then have to be georeferenced
+
 ***
 
 #### Project with using helper LINESTRINGs 
