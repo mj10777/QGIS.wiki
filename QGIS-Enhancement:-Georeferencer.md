@@ -167,7 +167,7 @@ many of the present georeferencer files
 
 ## Performance Implications
 
-should speed up the usages
+The loading and usage is notbly swifter
 * when > 200 Gcp-Points
 
 ## Further Considerations/Improvements
