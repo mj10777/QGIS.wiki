@@ -123,10 +123,19 @@ The Database, in this case, could contain all needed information for the 36 file
 #### Project with using helper LINESTRINGs 
 * all images as seen in QGIS
 
+The georeferecer, when creating a project, will also create some helper Tables
+* for POINTs, LINESTRINGs and POLYGONs
+which are intended to help in the placement of the Gcp-Points
+
  ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.04.png)
+
+A Gcp-Master Database (with 'Well-Known-Positions') can be loaded
+* with one click, the Gcp-Master points that can be seen in QGIS
+   * can be imported as a Gcp-Point, with the Spatialite-Gcp logic calulating the Pixel position
 
  ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
 
+***
 
 #### Pdf showing, in more detail, how to use the new functionality of the georeferencer  
 
