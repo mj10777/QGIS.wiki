@@ -157,7 +157,7 @@ A Gcp-Master Database (with 'Well-Known-Positions') can be loaded
 * Loading the created 4 images into a project
 * How, with help of a Gcp-Master Database and the Spatialite Gcp-Logic, the needed gcp points can be swiftly created  
 
-   * [[`Pdf showing usage for a Folds project [5.5 MB]'|https://raw.github.com/mj10777/QGIS/wiki/QGIS-Enhancement%3A-Georeferencer/pdf/qgis.1750.Berlin_Plan_de_la_ville_Schmettau.pdf ]]
+   * [[`Download link of the Pdf showing usage for a Folds project [5.5 MB]'|https://raw.github.com/mj10777/QGIS/wiki/QGIS-Enhancement%3A-Georeferencer/pdf/qgis.1750.Berlin_Plan_de_la_ville_Schmettau.pdf ]]
 
 ***
 
