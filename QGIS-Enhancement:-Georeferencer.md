@@ -44,7 +44,14 @@ The Spatialite Sql-command **HasGCP()** is called to determine this
 ## Proposed Solution
 
 Adapt present '.points' to a Spatialite version
-* that can be read by OGR  and used by **QgsVectorLayer**
+* that can be read by OGR and used by **QgsVectorLayer**
+
+Create a gdal script, with cutline Polygons, to extract portions of the ungeorefenced image
+
+Create 'helper' cutline tables for POINTs, LINESTRINGs and POLYGONs as part of the project
+
+Load an extra Gcp-Master Database that can import 'Well-Known-Points'
+* and together with the Spatialite-Gcp logic calculate the pixel position in the ungeorefenced image.
 
 ### Example(s)
 #### Project many different Maps of a Series
