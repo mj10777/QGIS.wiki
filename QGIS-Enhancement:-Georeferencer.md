@@ -121,15 +121,22 @@ The Database, in this case, could contain all needed information for the 36 file
 ***
 
 #### Project with using helper LINESTRINGs 
-* all images as seen in Georeferencer
+* all images as seen in QGIS
 
  ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.04.png)
 
  ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
 
 
+#### Pdf showing, in more detail, how to use the new functionality of the georeferencer  
 
-   * [[`Pdf showing usage for a Folds project|https://raw.github.com/mj10777/QGIS/wiki/QGIS-Enhancement%3A-Georeferencer/pdf/qgis.1750.Berlin_Plan_de_la_ville_Schmettau.pdf ]]
+[The original image, which can be viewed in wikimedia](https://commons.wikimedia.org/wiki/File:Schmettau_Plan_de_la_Ville_de_Berlin_1750.jpg) contains 4 plates.
+
+* How, together with gdal, to extract the 4 portions of the unggeoreferenced image
+* Loading the created 4 images into a project
+* How, with help of a Gcp-Master Database and the Spatialite Gcp-Logic, the needed gcp points can be swiftly created  
+
+   * [[`Pdf showing usage for a Folds project [5.5 MB]'|https://raw.github.com/mj10777/QGIS/wiki/QGIS-Enhancement%3A-Georeferencer/pdf/qgis.1750.Berlin_Plan_de_la_ville_Schmettau.pdf ]]
 
 ***
 
