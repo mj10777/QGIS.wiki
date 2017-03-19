@@ -43,7 +43,7 @@ The Spatialite Sql-command **HasGCP()** is called to determine this
 
 ## Proposed Solution
 
-Adapt present '.points' to a Spatialite version
+Adapt present '.points' text file to a Spatialite Database
 * that can be read by OGR and used by **QgsVectorLayer**
 
 Create a gdal script, with cutline Polygons, to extract portions of the ungeorefenced image
