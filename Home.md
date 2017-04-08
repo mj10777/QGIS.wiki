@@ -5,5 +5,5 @@ Welcome to the QGIS wiki!
 <a name="table_of_content"/>
 
 * [Building QGIS 3.*](Building-QGIS-3)
-* [QRasterLayer: Reading Metadata](QRasterLayerReadMetadata)
+* [QRasterLayer: Reading Metadata](QRasterLayer:-Reading-Metadata)
 
