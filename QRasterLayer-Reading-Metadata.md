@@ -11,10 +11,15 @@
 
 [Classes](#classes)
 
+[need for a 'Copyright' field](#copyright)
+
 ---
 <a name="concept"/>
 
 ### Concept
+
+At present the collection and displaying of metadata concentrates on 
+* displaying the data in a Html-format for the 
 
 ---
 <a name="classes"/>
@@ -59,6 +64,57 @@ metadata()
 ...
 QMap< int, QVariant > mProviderProperties;
 </pre>
+
+---
+<a name="copyright"/>
+
+From [Overhaul Metadata Management In QGIS #91](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/91)
+
+What thoughts are being made to add a 'Copyright' field 
+*  that Acknowledge the copyright and the source of the data
+
+to the Layers Panel Description area?
+
+This is often a requirement for the use of OpenData sources, such as:
+
+https://www.ordnancesurvey.co.uk/opendata/licensing.html
+`Acknowledge the copyright and the source of the data by including the following attribution statement: ‘Contains Ordnance Survey data © Crown copyright and database right 2013’.`
+
+When geo-referencing an image from such a source, I add a 
+* **TIFFTAG_COPYRIGHT** to the original image
+
+which is then taken over when geo-referencing the image with gdal, being one of the tags supported by Geo-Tiffs:
+
+http://www.gdal.org/frmt_gtiff.html
+* look for 'Metadata'
+
+---
+For the RasterLite2 project, Alessandro Furieri (Sandro) and I discussed this matter and the final decision was to add a copyright and licence fields, together with the existing title and abstract fields for both
+* raster and vector data
+
+to the metadata tables.
+
+The next spatialite version will create a **data_licenses** table and fill it with a list of common licenses for all new Databases.
+
+The idea being, in this way, to **avoid** any legal hassle by offering a means to store and for views to display the information as needed or required.
+
+So when a Geo-Tiff is being imported, when the following TIFFTAGs are found:
+* **TIFFTAG_DOCUMENTNAME** as **Title**
+* **TIFFTAG_IMAGEDESCRIPTION** as **Abstract**
+* **TIFFTAG_COPYRIGHT** as **copyright**
+* **TIFFTAG_GDAL_NODATA** as **nodata**
+
+they will be taken over.
+
+---
+After reading this and the other concepts, I was surprised to see that this aspect was not included.
+It seems that even the 'Dublin Core' and 'ISO 19115' also do not deal with this
+
+In the case of  'Dublin Core', it seems to even have been removed:
+http://dublincore.org/workshops/dc1/report.shtml
+`As a result of the restricted focus of the workshop, certain issues required for a complete description of DLOs, such as cost, archival status and copyright information, were eliminated from the scope of the discussion.`
+
+But for QGIS, I would say,  it would be wise to also to **avoid** any legal hassle by adding a copyright field to to Layers Panel Description area and the metadata concept.
 
 
 ---
