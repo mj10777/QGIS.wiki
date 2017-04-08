@@ -7,9 +7,28 @@
 **Topics**
 <a name="topics"/>
 
-[Building QGIS 3.0 from scratch](Building-QGIS-3.0-from-scratch)
+[Concept](#concept)
+[Classes](#classes)
 
 ---
-2017-04-88: Mark Johnson, Berlin Germany
+<a name="concept"/>
+
+### Concept
+
+---
+<a name="classes"/>
+
+### Classes
+
+* QRasterLayer
+* QVectorLayer
+   * dataProvider()
+
+* QgsDataProvider
+   * QgsRasterDataProvider
+   * QgsVectorDataProvider
+
+---
+2017-04-08: Mark Johnson, Berlin Germany
 
 ---
