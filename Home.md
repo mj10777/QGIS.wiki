@@ -6,5 +6,8 @@ Welcome to the QGIS wiki!
 
 * [Building QGIS 3.*](Building-QGIS-3)
 * [QRasterLayer: Reading Metadata](QRasterLayer-Reading-Metadata)
-* [QRasterLayer: Reading Metadata](QRasterLayer:-Reading-Metadata)
 
+---
+2017-04-08: Mark Johnson, Berlin Germany
+
+---
