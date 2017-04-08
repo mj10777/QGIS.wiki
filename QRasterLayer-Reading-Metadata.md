@@ -19,7 +19,15 @@
 ### Concept
 
 At present the collection and displaying of metadata concentrates on 
-* displaying the data in a Html-format for the 
+* displaying the data in a Html-format for the use in the Layers Panel Description area
+
+The need, I believe exists, to also store the original METADATA
+* so that read and reused when needed
+   * without having to parse out the html returned from QMapLayer.metadata() function
+
+Also, at present, not many of the DataProvider actually retrieve the MetaData
+* possibly only Wms
+   * **TIFFTAG** from Geo-Tiffs are not retrieved
 
 ---
 <a name="classes"/>
@@ -68,7 +76,7 @@ QMap< int, QVariant > mProviderProperties;
 ---
 <a name="copyright"/>
 
-From [Overhaul Metadata Management In QGIS #91](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/91)
+From [Overhaul Metadata Management In QGIS #91 : Message from 2017-04-08](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/91)
 
 What thoughts are being made to add a 'Copyright' field 
 *  that Acknowledge the copyright and the source of the data
