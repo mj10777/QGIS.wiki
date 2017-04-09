@@ -54,13 +54,16 @@ metadata()
 * QgsDataProvider
    * QgsRasterDataProvider
       * QgsGdalProvider
-      * QgsAfsProvider
+         * can have more than name, description and keywords [metadata function extra data]
+      * QgsAmsProvider
       * QgsGrassRasterProvider
       * QgsWcsProvider
       * QgsWmsProvider
+         * only name, description and keywords [metadata function retrieves only image specific data]
    * QgsVectorDataProvider
       * QgsOgrProvider
       * QgsAfsProvider
+         * only name and description [no implemented metadata function]
       * QgsDb2Provider
       * QgsDelimitedTextProvider
       * QgsGPXProvider
