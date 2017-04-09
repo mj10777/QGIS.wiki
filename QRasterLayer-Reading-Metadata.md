@@ -53,7 +53,25 @@ metadata()
 
 * QgsDataProvider
    * QgsRasterDataProvider
+      * QgsGdalProvider
+      * QgsAfsProvider
+      * QgsGrassRasterProvider
+      * QgsWcsProvider
+      * QgsWmsProvider
    * QgsVectorDataProvider
+      * QgsOgrProvider
+      * QgsAfsProvider
+      * QgsDb2Provider
+      * QgsDelimitedTextProvider
+      * QgsGPXProvider
+      * QgsGrassProvider
+      * QgsMemoryProvider
+      * QgsMssqlProvider
+      * QgsOracleProvider
+      * QgsPostgresProvider
+      * QgsSpatiaLiteProvider
+      * QgsVirtualLayerProvider
+      * QgsWFSProvider
 
    
 <pre>
