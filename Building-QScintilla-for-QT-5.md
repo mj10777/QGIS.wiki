@@ -35,6 +35,8 @@ The source code can be downloaded from this site:
 or with the wget command:
 * `wget https://sourceforge.net/projects/pyqt/files/QScintilla2/QScintilla-2.10/QScintilla_gpl-2.10.tar.gz`
 
+   * 2017-10-24: used for QT 5.9.2
+
 ***
 Unpack the source from the archive.
 
@@ -118,6 +120,6 @@ For the QGIS 3 Project, these values for the library and include directories mus
 * **QSCINTILLA_LIBRARY** : /home/mj10777/000_links/apps_local/libQt571/lib/**libqscintilla2_qt5.so**
 
 ---
-2017-03-18: Mark Johnson, Berlin Germany
+2017-10-24: Mark Johnson, Berlin Germany
 
 ---
