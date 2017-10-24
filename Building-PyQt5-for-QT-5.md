@@ -35,6 +35,14 @@ The source code can be downloaded from this site:
 or with the wget command:
 * `wget https://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.8.1/PyQt5_gpl-5.8.1.tar.gz`
 
+* ['PyQt5 5.9 source'](https://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.9/)
+
+with the wget command:
+* `wget https://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.9/PyQt5_gpl-5.9.tar.gz/download`
+
+needs sip 4.19.3
+   * 2017-10-24: used for QT 5.9.2
+
 ***
 Unpack the source from the archive.
 
@@ -123,6 +131,6 @@ For the QGIS 3 Project, these values for the library and include directories mus
 * **QSCI_SIP_DIR** : /home/mj10777/000_links/apps_local/libQt571/share/sip/**PyQt5**
 
 ---
-2017-03-18: Mark Johnson, Berlin Germany
+2017-10-24: Mark Johnson, Berlin Germany
 
 ---
