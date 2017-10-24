@@ -35,6 +35,13 @@ The source code can be downloaded from this site:
 or with the wget command:
 * `wget https://sourceforge.net/projects/pyqt/files/sip/sip-4.19.1/sip-4.19.1.tar.gz`
 
+* ['SIP 4.19.3 Source'](https://sourceforge.net/projects/pyqt/files/sip/sip-4.19.3/)
+
+with the wget command:
+* `wget https://sourceforge.net/projects/pyqt/files/sip/sip-4.19.3/sip-4.19.3.tar.gz/download`
+
+   * 2017-10-24: used for QT 5.9.2
+
 ***
 Unpack the source from the archive.
 
@@ -110,6 +117,6 @@ make install
 * none
 
 ---
-2017-03-18: Mark Johnson, Berlin Germany
+2017-10-24: Mark Johnson, Berlin Germany
 
 ---
