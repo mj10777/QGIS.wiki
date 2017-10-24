@@ -31,6 +31,7 @@ The source code can be downloaded from this site
 
 or with the wget command:
 * `wget http://download.kde.org/stable/qca/2.1.3/src/qca-2.1.3.tar.xz`
+   * 2017-10-24: used for QT 5.9.2
 
 
 ***
@@ -111,6 +112,6 @@ For the QGIS 3 Project, these values for the library and include directories mus
 * **QCA_LIBRARY** : /home/mj10777/000_links/apps_local/libQt571/lib/**libqca-qt5.so**
 
 ---
-2017-03-18: Mark Johnson, Berlin Germany
+2017-10-24: Mark Johnson, Berlin Germany
 
 ---
