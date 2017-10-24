@@ -78,6 +78,24 @@ To simplify the installation
   * to **libQt571/lib**
 
 ***
+For QT 5.9.2, I adapted **qwtconfig.pri** changing the **QWT_INSTALL_PREFIX** value from
+* /usr/local/qwt-$$QWT_VERSION
+to
+*  /home/mj10777/000_links/apps_local/libQt592
+
+then
+
+```c
+mkdir build.qt592
+cd  build.qt592
+qmake ../qwt.pro
+
+make
+
+make install
+```
+
+***
 
 **Build and install**
 <a name="build"/>
