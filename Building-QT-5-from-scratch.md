@@ -21,7 +21,9 @@
    * [Building QScintilla - Version 2.10](Building-QScintilla-for-QT-5)
    * [Building PyQt5 - Version 5.8.1](Building-PyQt5-for-QT-5)
 
+Portion of these pages has been adapted for use with QT 5.9.2
+
 ---
-2017-03-18: Mark Johnson, Berlin Germany
+2017-10-24: Mark Johnson, Berlin Germany
 
 ---
