@@ -49,6 +49,15 @@ Unpack the source from the archive.
    * in my case in */home/mj10777/000_links/apps_local/libQt571/bin/qmake*
 * [that SIP has been installed](Building-SIP-for-QT-5)
 
+Enter **Qt4Qt5** directory, inside the directory when the source-code was unpacked
+```c
+cd QScintilla_gpl-2.10/Qt4Qt5
+mkdir build.qt592
+cd build.qt592
+qmake ../qscintilla.pro
+make install
+```
+
 Enter **Python** directory, inside the directory when the source-code was unpacked
 ```c
 cd QScintilla_gpl-2.10/Python
