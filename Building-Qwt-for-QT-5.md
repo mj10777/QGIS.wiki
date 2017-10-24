@@ -34,6 +34,7 @@ The source code can be downloaded from this site:
 
 or with the wget command:
 * `wget https://sourceforge.net/projects/qwt/files/qwt/6.1.3/qwt-6.1.3.tar.bz2`
+   * 2017-10-24: used for QT 5.9.2
 
 ***
 Unpack the source from the archive.
@@ -103,6 +104,6 @@ For the QGIS 3 Project, these values for the library and include directories mus
 * **QWT_LIBRARY** : /home/mj10777/000_links/apps_local/libQt571/lib/**libqwt.so**
 
 ---
-2017-03-18: Mark Johnson, Berlin Germany
+2017-10-24: Mark Johnson, Berlin Germany
 
 ---
