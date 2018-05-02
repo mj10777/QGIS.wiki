@@ -160,7 +160,7 @@ This series (from 1890-1920) used its own coordinate system (Soldner Rathausnetz
 
   * ![Project Single Map](images/qgis.georeferencer.map_gcp_without_cutline.png)
 
-Unfortunately, the grid itself was vertically/horizontally off by 0.173311 degrees, so the outer areas were off by over 10 meters. Here a sample of the (corrected) outer area, with the green stars showing the old position (off by 1.37 meters). The red overlayed map, a digital georefenced map of 2010, shows that the position is now correct.
+Unfortunately, the grid itself was vertically/horizontally off by 0.173311 degrees, so the outer areas were off by over 10 meters. Here a sample of the (corrected) outer area, with the green stars showing the old position (off by 12.37 meters). The red overlayed map, a digital georefenced map of 2010, shows that the position is now correct.
 
  ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.grid_shift.png)
 
