@@ -190,6 +190,6 @@ Due to the API changes in QGIS 3, QGIS 2.* cannot be supported
 ## Issue Tracking ID(s)
 
 TABLEs with more than 1 Geometry
-* [Gdal 2.*](https://hub.qgis.org/issues/12479)
+* [Gdal 2.*](https://issues.qgis.org/issues/12479)
 
 
