@@ -161,7 +161,10 @@ This series used its own coordinate system (Soldner Rathausnetz) and was based o
   * ![Project Single Map](images/qgis.georeferencer.map_gcp_without_cutline.png)
 
 Unfortunately, the grid itself was vertically/horizontally off by 0.173311 degrees, so the outer areas were off by 10.56 meters.
-Since Spatialite offers functions for the creation of grids (ST_SquareGrid) and Rotation of Points (RotateCoordinates), the Gcp-Master Database could be rebuild with the new values.
+
+ ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.grid_shift.png)
+
+Since Spatialite offers functions for the creation of grids (ST_SquareGrid) and Rotation of Points (RotateCoordinates), the Gcp-Master Database could be rebuild with the shifted/rotated values.
 After setting the area of the Gcp-Master-Point (the red circle) to a higher value, all of these points could be updated for all 49 Maps. 
 
  ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
