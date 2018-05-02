@@ -56,7 +56,7 @@ Load an extra Gcp-Master Database that can import 'Well-Known-Points'
 * and together with the Spatialite-Gcp logic calculate the pixel position in the ungeorefenced image.
 
 ### Example(s)
-#### Project many different Maps of a Series
+#### Project containg many different Maps of a Series
 * all images as seen in QGIS
 
 One project used during the development contains
