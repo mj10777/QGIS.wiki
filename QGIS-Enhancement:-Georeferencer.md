@@ -143,11 +143,17 @@ which are intended to help in the placement of the Gcp-Points
 
 A Gcp-Master Database (with 'Well-Known-Positions') can be loaded
 * with one click, the Gcp-Master points that can be seen in QGIS
-   * can be imported as a Gcp-Point, with the Spatialite-Gcp logic calulating the Pixel position
+   * can be imported as a Gcp-Point, with the Spatialite-Gcp logic calculating the Pixel position
 * The red circle (displaying an area of 2.5 meters around the point) shows the Gcp-Master-Point
 * the green circle (displaying an area of 1.0 meters around the point) shows the Gcp-Point
 
 With the **Meters as Scale** setting, these values can be changed as needed.
+
+The Gcp-Master Database can also be used for updating existing (Map)-Points
+* if the existing Gcp-Point is within the area of the Gcp-Master-Point (the red circle)
+   * the value of the Gcp-Point would be updated with the value of the Gcp-Master-Point
+
+In this way common Points, on different maps being georeferenced, can use the same value.
 
  ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
 
