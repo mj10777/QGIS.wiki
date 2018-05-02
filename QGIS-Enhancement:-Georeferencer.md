@@ -236,7 +236,8 @@ many of the present georeferencer files
 ## Performance Implications
 
 The loading and usage is notably swifter
-* when > 200 Gcp-Points
+* when > 200 Gcp-Points: the present georefencer became very sluggish
+* this no longer happens since normal vector layers are being used
 
 ## Further Considerations/Improvements
 
