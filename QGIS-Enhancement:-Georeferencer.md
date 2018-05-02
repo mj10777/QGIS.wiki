@@ -55,6 +55,10 @@ As you can see, it has been placed exactly where it should (not) be, do to some 
 All that needs to be done to the correct the map-point (shown right of the map-point).
 
   * ![Project Overview Map](images/qgis.georeferencer.spatialite_gcp.png)
+(Unfortunately, this 'correction' causes more problems that it resolves)
+
+If the used Spatialite has been compiled with Gcp-Logic, this logic will, as default, be used. If the Gcp-Logic fails (not enough points), or has been turned off, then the present dialog will always be shown go add the map-point.
+
 
 ***
 
