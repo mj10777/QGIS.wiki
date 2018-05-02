@@ -175,6 +175,10 @@ The image below shows the area around Point #17, where 4 maps have been combined
 
  ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.area_17.png)
 
+Same area without the grid, but with the old position, which here is 5 meters off. 
+
+ ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.area_17_grid_shift.png)
+
 ***
 
 #### Pdf showing, in more detail, how to use the new functionality of the georeferencer  
