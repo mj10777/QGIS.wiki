@@ -176,25 +176,20 @@ The loading and usage is notbly swifter
 
 ## Further Considerations/Improvements
 
-Preparation for a QGIS 3.0
+Prepared for a QGIS 3.0
 * without direct '.points' support
 
-Gdal 2.* support must be properly handled
-* the the designed Database TABLE contains 2 geometry fields
+The Spatialite Provider must be used 
+* since the designed Database TABLE contains 2 geometry fields, which the QgsOgrProvider (as of January 2018) does not support
 
 
 ## Backwards Compatibility
 
-QGIS 2.*
+Due to the API changes in QGIS 3, QGIS 2.* cannot be supported
 
 ## Issue Tracking ID(s)
 
 TABLEs with more than 1 Geometry
 * [Gdal 2.*](https://hub.qgis.org/issues/12479)
 
-Metadata being improperly read that contains UTF-8
-* [QgsRasterDataProvider::cStringList2Q_ without UTF8 support](https://hub.qgis.org/issues/15978)
 
-## Votes
-
-(required)
