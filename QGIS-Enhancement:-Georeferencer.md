@@ -49,15 +49,22 @@ These points should be widely spaced and reliable/accurate. When a new pixel-poi
 
 In this sample, the map contains 32 points (20 are the 400 meter grid points, the rest are edges).
 One street side does not quite match the next map, so a gcp-point will be added to correct this error. 
+
 The left portion of the image shows the new pixel-point that has been added.
 The right portion shows the map-point that Spatialite Gcp-Logic has added.
+
 As you can see, it has been placed exactly where it should (not) be, do to some image error.
 All that needs to be done to the correct the map-point (shown right of the map-point).
+In most cases, it is a matter of adjustment of a few pixels.
 
   * ![Project Overview Map](images/qgis.georeferencer.spatialite_gcp.png)
-(Unfortunately, this 'correction' causes more problems that it resolves)
+
+(Unfortunately, this 'correction' causes more problems that it resolves, so I removed the point)
 
 If the used Spatialite has been compiled with Gcp-Logic, this logic will, as default, be used. If the Gcp-Logic fails (not enough points), or has been turned off, then the present dialog will always be shown go add the map-point.
+
+It is also possible to add a map-point, which will create the pixel-point.
+* this is what happens when gcp-master points are imported
 
 
 ***
