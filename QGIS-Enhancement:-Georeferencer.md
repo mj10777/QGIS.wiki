@@ -155,17 +155,23 @@ The Gcp-Master Database can also be used for updating existing (Map)-Points
 
 In this way common Points, on different maps being georeferenced, can use the same value.
 
-Another practical use for this project, that contains a 400 meter grid covering the 49 maps
+Another practical use for this project, that contains a 400 meter grid covering the 49 maps.
+This series used its own coordinate system (Soldner Rathausnetz) and was based on 'Soldner 18', with 0,0 based on the tower of the city hall. This is where the grid starts and the position there is correct.
 
   * ![Project Single Map](images/qgis.georeferencer.map_gcp_without_cutline.png)
 
-was that the grid (which I assume was printed with extra plates) itself was vertically/horizontally off by 0.173311 degrees, so the outer areas were off by 10.56 meters.
-Since Spatialite offers functions for the creation of grids (ST_SquareGrid) and Rotation of Points (RotateCoordinates), the Gcp-Master Database could be rebuild with the new values.
+Unfortunately, the grid itself was vertically/horizontally off by 0.173311 degrees, so the outer areas were off by 10.56 meters.
+
+ ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.grid_shift.png)
+
+Since Spatialite offers functions for the creation of grids (ST_SquareGrid) and Rotation of Points (RotateCoordinates), the Gcp-Master Database could be rebuild with the shifted/rotated values.
 After setting the area of the Gcp-Master-Point (the red circle) to a higher value, all of these points could be updated for all 49 Maps. 
+
+ ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
 
 Also, since the outer (Map)-Points of each map are also used in the next Map, using this method insures that when combining the 49 Maps into 1 Map, the common points are exact.
 
- ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
+ ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.area_17.png)
 
 ***
 
