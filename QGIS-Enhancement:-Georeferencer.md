@@ -147,6 +147,8 @@ A Gcp-Master Database (with 'Well-Known-Positions') can be loaded
 * The red circle (displaying an area of 2.5 meters around the point) shows the Gcp-Master-Point
 * the green circle (displaying an area of 1.0 meters around the point) shows the Gcp-Point
 
+With the **Meters as Scale** setting, these values can be changed as needed.
+
  ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
 
 ***
