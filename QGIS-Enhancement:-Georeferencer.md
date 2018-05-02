@@ -97,6 +97,9 @@ Project with cutlines:
 * 49 single maps that belong to a series
   * ![Project Single Map](images/qgis.georeferencer.map_gcp_without_cutline.png)
 
+* Load one of the 49 single maps in the project
+  * ![Project Overview Map](images/qgis.georeferencer.gcp_coverages_list.png)
+
 Map with cutlines:
   * ![Project Single Map with Cutline](images/qgis.georeferencer.map_gcp_with_cutline.png)
 
