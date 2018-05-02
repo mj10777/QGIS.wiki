@@ -169,7 +169,7 @@ After setting the area of the Gcp-Master-Point (the red circle) to a higher valu
 
  ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
 
-Also, since the outer (Map)-Points of each map are also used in the next Map, using this method insures that when combining the 49 Maps into 1 Map, the common points are exact.
+Also, since the outer (Map)-Points of each map are also used in the next Map, using this method insures that when combining the 49 Maps into 1 Map, the common points are exact. (The images shows the area around Point #17, where 4 maps have been combined. The green line is the corrected grid)
 
  ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.area_17.png)
 
