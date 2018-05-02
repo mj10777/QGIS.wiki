@@ -155,6 +155,14 @@ The Gcp-Master Database can also be used for updating existing (Map)-Points
 
 In this way common Points, on different maps being georeferenced, can use the same value.
 
+Another practical use for this project, that contains a 400 meter grid covering the 49 maps
+
+  * ![Project Single Map](images/qgis.georeferencer.map_gcp_without_cutline.png)
+
+was that the grid (which I assume was printed with extra plates) itself was vertically/horizontally off by 0.173311 degrees, so the outer areas were off by 10.56 meters.
+Since Spatialite offers functions for the creation of grids (ST_SquareGrid) and Rotation of Points (RotateCoordinates), the Gcp-Master Database could be rebuild with the new values.
+After setting the area of the Gcp-Master-Point (the red circle) to a higher value, all of these points could be updated for all 49 Maps. 
+
  ![Project Overview Folds-Map with Cutline](images/qgis.create_cutline_linestring.05.png)
 
 ***
