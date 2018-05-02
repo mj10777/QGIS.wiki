@@ -156,11 +156,11 @@ The Gcp-Master Database can also be used for updating existing (Map)-Points
 In this way common Points, on different maps being georeferenced, can use the same value.
 
 Another practical use for this project, that contains a 400 meter grid covering the 49 maps.
-This series used its own coordinate system (Soldner Rathausnetz) and was based on 'Soldner 18', with 0,0 based on the tower of the city hall. This is where the grid starts and the position there is correct.
+This series (from 1890-1920) used its own coordinate system (Soldner Rathausnetz) and was based on 'Soldner 18', with 0,0 based on the tower of the city hall. This is where the grid starts and the position there is correct.
 
   * ![Project Single Map](images/qgis.georeferencer.map_gcp_without_cutline.png)
 
-Unfortunately, the grid itself was vertically/horizontally off by 0.173311 degrees, so the outer areas were off by 10.56 meters.
+Unfortunately, the grid itself was vertically/horizontally off by 0.173311 degrees, so the outer areas were off by over 10 meters. Here a sample of the (corrected) outer area, with the green stars showing the old position (off by 1.37 meters). The red overlayed map, a digital georefenced map of 2010, shows that the position is now correct.
 
  ![Project Overview Folds-Map with Cutline](images/qgis.georeferencer.grid_shift.png)
 
@@ -179,7 +179,7 @@ Also, since the outer (Map)-Points of each map are also used in the next Map, us
 
 [The original image, which can be viewed in wikimedia](https://commons.wikimedia.org/wiki/File:Schmettau_Plan_de_la_Ville_de_Berlin_1750.jpg) contains 4 plates.
 
-* How, together with gdal, to extract the 4 portions of the unggeoreferenced image
+* How, together with gdal, to extract the 4 portions of the ungeoreferenced image
 * Loading the created 4 images into a project
 * How, with help of a Gcp-Master Database and the Spatialite Gcp-Logic, the needed gcp points can be swiftly created  
 
@@ -193,7 +193,7 @@ many of the present georeferencer files
 
 ## Performance Implications
 
-The loading and usage is notbly swifter
+The loading and usage is notably swifter
 * when > 200 Gcp-Points
 
 ## Further Considerations/Improvements
