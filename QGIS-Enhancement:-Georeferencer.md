@@ -98,7 +98,12 @@ Project with cutlines:
   * ![Project Single Map](images/qgis.georeferencer.map_gcp_without_cutline.png)
 
 * Load one of the 49 single maps in the project
-  * ![Project Overview Map](images/qgis.georeferencer.gcp_coverages_list.png)
+   ![Project Overview Map](images/qgis.georeferencer.gcp_coverages_list.png)
+  * to open a project (database), use the 'Open Gcp-Database' menu (the above list will then be shown)
+  * to add a new map to a project, simply use the 'Load Raster' menu
+     * if a project has not been opened and the database was not found in that directory
+        * a project (database) will be created using the SRIF of the main QGIS canvas
+  * the absolute path to each the rasters will be stored in the database, so the database can later be moved elsewhere
 
 Map with cutlines:
   * ![Project Single Map with Cutline](images/qgis.georeferencer.map_gcp_with_cutline.png)
