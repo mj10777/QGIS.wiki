@@ -1,6 +1,6 @@
 # QGIS Enhancement: Georeferencer
 
-**Date** 2016/12/27
+**Date** 2018/05/02
 
 **Author** Mark Johnson (@user)
 
@@ -8,7 +8,7 @@
 
 **maintainer** @user
 
-**Version** QGIS 2.18
+**Version** QGIS 3.00
 
 # Summary
 
@@ -37,7 +37,7 @@ The Spatialite Sql-Api offers possibilities to simplify the process of creating 
    * and is based on  'GrassGis code GPLv2+'
 * [Spatialite - Ground Control Points](https://www.gaia-gis.it/fossil/libspatialite/wiki?name=Ground+Control+Points)
 
-The Spatialite Sql-command **HasGCP()** is called to determine this
+The Spatialite Sql-command **HasGCP()** is called to determine if the used Spatialite version supports GCP
 * the Spatialite Gcp-Logic will only be used when this returns true during runtime
 
 
