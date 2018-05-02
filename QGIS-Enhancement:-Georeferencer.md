@@ -30,6 +30,8 @@ Lack of default settings based on initial input
 * Srid taken from present QGIS settings as default
 * Output file names
 
+***
+
 ## Spatialite Gcp-Logic
 
 The Spatialite Sql-Api offers possibilities to simplify the process of creating new Gcp-Points
@@ -40,7 +42,17 @@ The Spatialite Sql-Api offers possibilities to simplify the process of creating 
 The Spatialite Sql-command **HasGCP()** is called to determine if the used Spatialite version supports GCP
 * the Spatialite Gcp-Logic will only be used when this returns true during runtime
 
-The Spatialite Gcp-Logic can be turned on/off as desired. When off the present dialog to set points will be used.
+The Spatialite Gcp-Logic can be turned on/off as desired. When off, the present dialog to set points will be used.
+
+The Spatialite Gcp-Logic will be used after about 3-4 points have been added (using the present dialog).
+These points should be widely spaced and reliable/accurate. When a new pixel-point is added, it will compare all the existing pixel/map-points and calculate where the new map-point should be and add it.
+
+In this sample, the map contains 32 points (20 are the 400 meter grid points, the rest are edges).
+One street side does not quite match the next map, so a gcp-point will be added to correct this error.  
+
+  * ![Project Overview Map](images/qgis.georeferencer.spatialite_gcp.png)
+
+***
 
 
 ## Proposed Solution
