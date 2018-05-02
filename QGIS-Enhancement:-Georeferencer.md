@@ -48,7 +48,11 @@ The Spatialite Gcp-Logic will be used after about 3-4 points have been added (us
 These points should be widely spaced and reliable/accurate. When a new pixel-point is added, it will compare all the existing pixel/map-points and calculate where the new map-point should be and add it.
 
 In this sample, the map contains 32 points (20 are the 400 meter grid points, the rest are edges).
-One street side does not quite match the next map, so a gcp-point will be added to correct this error.  
+One street side does not quite match the next map, so a gcp-point will be added to correct this error. 
+The left portion of the image shows the new pixel-point that has been added.
+The right portion shows the map-point that Spatialite Gcp-Logic has added.
+As you can see, it has been placed exactly where it should (not) be, do to some image error.
+All that needs to be done to the correct the map-point (shown right of the map-point).
 
   * ![Project Overview Map](images/qgis.georeferencer.spatialite_gcp.png)
 
